@@ -1820,8 +1820,8 @@
             "ref": "Rainbow Route/Goal 1/Small Chest/"
           },
           {
-            "name": "Reach The Goal!",
-            "ref": "Rainbow Route/Goal 1/Reach The Goal!/"
+            "name": "Goal Game",
+            "ref": "Rainbow Route/Goal 1/Goal Game/"
           }
         ],
         "map_locations": [
@@ -1872,8 +1872,8 @@
             "ref": "Rainbow Route/Goal 2/Battery/"
           },
           {
-            "name": "Reach The Goal!",
-            "ref": "Rainbow Route/Goal 2/Reach The Goal!/"
+            "name": "Goal Game",
+            "ref": "Rainbow Route/Goal 2/Goal Game/"
           }
         ],
         "map_locations": [
@@ -1924,8 +1924,8 @@
             "ref": "Rainbow Route/Goal 3/Max Tomato/"
           },
           {
-            "name": "Reach The Goal!",
-            "ref": "Rainbow Route/Goal 3/Reach The Goal!/"
+            "name": "Goal Game",
+            "ref": "Rainbow Route/Goal 3/Goal Game/"
           }
         ],
         "map_locations": [
@@ -3106,8 +3106,8 @@
           "ref": "Moonlight Mansion/Goal 1/Enter Moonlight Mansion Goal 1/"
         },
         {
-          "name": "Reach The Goal!",
-          "ref": "Moonlight Mansion/Goal 1/Reach The Goal!/"
+          "name": "Goal Game",
+          "ref": "Moonlight Mansion/Goal 1/Goal Game/"
         }
       ],
       "map_locations": [
@@ -3170,8 +3170,8 @@
           "ref": "Moonlight Mansion/Goal 2/Cherry/"
         },
         {
-          "name": "Reach The Goal!",
-          "ref": "Moonlight Mansion/Goal 2/Reach The Goal!/"
+          "name": "Goal Game",
+          "ref": "Moonlight Mansion/Goal 2/Goal Game/"
         }
       ],
       "map_locations": [
@@ -5077,8 +5077,8 @@
           "ref": "Mustard Mountain/Goal 1/Battery/"
         },
         {
-          "name": "Reach The Goal!",
-          "ref": "Mustard Mountain/Goal 1/Reach The Goal!/"
+          "name": "Goal Game",
+          "ref": "Mustard Mountain/Goal 1/Goal Game/"
         }
       ],
       "map_locations": [
@@ -5137,8 +5137,8 @@
           "ref": "Mustard Mountain/Goal 2/Battery/"
         },
         {
-          "name": "Reach The Goal!",
-          "ref": "Mustard Mountain/Goal 2/Reach The Goal!/"
+          "name": "Goal Game",
+          "ref": "Mustard Mountain/Goal 2/Goal Game/"
         }
       ],
       "map_locations": [
@@ -7085,8 +7085,8 @@
             "ref": "Olive Ocean/Goal 1/Enter Olive Ocean Goal 1/"
           },
           {
-            "name": "Reach The Goal!",
-            "ref": "Olive Ocean/Goal 1/Reach The Goal!/"
+            "name": "Goal Game",
+            "ref": "Olive Ocean/Goal 1/Goal Game/"
           }
         ],
         "map_locations": [
@@ -7129,8 +7129,8 @@
             "ref": "Olive Ocean/Goal 2/Small Chest/"
           },
           {
-            "name": "Reach The Goal!",
-            "ref": "Olive Ocean/Goal 2/Reach The Goal!/"
+            "name": "Goal Game",
+            "ref": "Olive Ocean/Goal 2/Goal Game/"
           }
         ],
         "map_locations": [
@@ -7299,12 +7299,12 @@
             "ref": "Peppermint Palace/Room 2/Enter Peppermint Palace Room 2/"
           },
           {
-            "name": "Small Chest 1",
-            "ref": "Peppermint Palace/Room 2/Small Chest 1/"
+            "name": "Small Chest Left",
+            "ref": "Peppermint Palace/Room 2/Small Chest Left/"
           },
           {
-            "name": "Small Chest 2",
-            "ref": "Peppermint Palace/Room 2/Small Chest 2/"
+            "name": "Small Chest Right",
+            "ref": "Peppermint Palace/Room 2/Small Chest Right/"
           }
         ],
         "map_locations": [
@@ -7439,16 +7439,16 @@
             "ref": "Peppermint Palace/Room 6/Enter Peppermint Palace Room 6/"
           },
           {
-            "name": "Small Chest 1",
-            "ref": "Peppermint Palace/Room 6/Small Chest 1/"
+            "name": "Small Chest Right",
+            "ref": "Peppermint Palace/Room 6/Small Chest Right/"
           },
           {
-            "name": "Small Chest 2",
-            "ref": "Peppermint Palace/Room 6/Small Chest 2/"
+            "name": "Small Chest Left",
+            "ref": "Peppermint Palace/Room 6/Small Chest Left/"
           },
           {
-            "name": "Small Chest 3",
-            "ref": "Peppermint Palace/Room 6/Small Chest 3/"
+            "name": "Small Chest Center",
+            "ref": "Peppermint Palace/Room 6/Small Chest Center/"
           }
         ],
         "map_locations": [
@@ -7551,12 +7551,12 @@
             "ref": "Peppermint Palace/Room 9/Enter Peppermint Palace Room 9/"
           },
           {
-            "name": "Small Chest 1",
-            "ref": "Peppermint Palace/Room 9/Small Chest 1/"
+            "name": "Small Chest Right",
+            "ref": "Peppermint Palace/Room 9/Small Chest Right/"
           },
           {
-            "name": "Small Chest 2",
-            "ref": "Peppermint Palace/Room 9/Small Chest 2/"
+            "name": "Small Chest Left",
+            "ref": "Peppermint Palace/Room 9/Small Chest Left/"
           }
         ],
         "map_locations": [
@@ -7591,16 +7591,16 @@
             "ref": "Peppermint Palace/Room 10/Enter Peppermint Palace Room 10/"
           },
           {
-            "name": "Small Chest 1",
-            "ref": "Peppermint Palace/Room 10/Small Chest 1/"
+            "name": "Small Chest Right",
+            "ref": "Peppermint Palace/Room 10/Small Chest Right/"
           },
           {
-            "name": "Small Chest 2",
-            "ref": "Peppermint Palace/Room 10/Small Chest 2/"
+            "name": "Small Chest Left",
+            "ref": "Peppermint Palace/Room 10/Small Chest Left/"
           },
           {
-            "name": "Small Chest 3",
-            "ref": "Peppermint Palace/Room 10/Small Chest 3/"
+            "name": "Small Chest Center",
+            "ref": "Peppermint Palace/Room 10/Small Chest Center/"
           }
         ],
         "map_locations": [
@@ -8165,12 +8165,12 @@
             "ref": "Peppermint Palace/Chest/Big Chest/"
           },
           {
-            "name": "Small Chest 1",
-            "ref": "Peppermint Palace/Chest/Small Chest 1/"
+            "name": "Small Chest Top",
+            "ref": "Peppermint Palace/Chest/Small Chest Top/"
           },
           {
-            "name": "Small Chest 2",
-            "ref": "Peppermint Palace/Chest/Small Chest 2/"
+            "name": "Small Chest Bottom",
+            "ref": "Peppermint Palace/Chest/Small Chest Bottom/"
           }
         ],
         "map_locations": [
@@ -8209,8 +8209,8 @@
             "ref": "Peppermint Palace/Goal 1/Enter Peppermint Palace Goal 1/"
           },
           {
-            "name": "Reach The Goal!",
-            "ref": "Peppermint Palace/Goal 1/Reach The Goal!/"
+            "name": "Goal Game",
+            "ref": "Peppermint Palace/Goal 1/Goal Game/"
           }
         ],
         "map_locations": [
@@ -8253,8 +8253,8 @@
             "ref": "Peppermint Palace/Goal 2/Small Chest/"
           },
           {
-            "name": "Reach The Goal!",
-            "ref": "Peppermint Palace/Goal 2/Reach The Goal!/"
+            "name": "Goal Game",
+            "ref": "Peppermint Palace/Goal 2/Goal Game/"
           }
         ],
         "map_locations": [
@@ -9151,12 +9151,12 @@
             "ref": "Radish Ruins/Room 22/Enter Radish Ruins Room 22/"
           },
           {
-            "name": "Small Chest 1",
-            "ref": "Radish Ruins/Room 22/Small Chest 1/"
+            "name": "Small Chest Bottom",
+            "ref": "Radish Ruins/Room 22/Small Chest Bottom/"
           },
           {
-            "name": "Small Chest 2",
-            "ref": "Radish Ruins/Room 22/Small Chest 2/"
+            "name": "Small Chest Top",
+            "ref": "Radish Ruins/Room 22/Small Chest Top/"
           }
         ],
         "map_locations": [
@@ -9369,8 +9369,8 @@
             "ref": "Radish Ruins/Goal 1/Small Chest/"
           },
           {
-            "name": "Reach The Goal!",
-            "ref": "Radish Ruins/Goal 1/Reach The Goal!/"
+            "name": "Goal Game",
+            "ref": "Radish Ruins/Goal 1/Goal Game/"
           }
         ],
         "map_locations": [
@@ -9409,8 +9409,8 @@
             "ref": "Radish Ruins/Goal 2/Enter Radish Ruins Goal 2/"
           },
           {
-            "name": "Reach The Goal!",
-            "ref": "Radish Ruins/Goal 2/Reach The Goal!/"
+            "name": "Goal Game",
+            "ref": "Radish Ruins/Goal 2/Goal Game/"
           }
         ],
         "map_locations": [
@@ -10393,8 +10393,8 @@
             "ref": "Candy Constellation/Goal 1/Enter Candy Constellation Goal 1/"
           },
           {
-            "name": "Reach The Goal!",
-            "ref": "Candy Constellation/Goal 1/Reach The Goal!/"
+            "name": "Goal Game",
+            "ref": "Candy Constellation/Goal 1/Goal Game/"
           }
         ],
         "map_locations": [
@@ -10433,8 +10433,8 @@
             "ref": "Candy Constellation/Goal 2/Enter Candy Constellation Goal 2/"
           },
           {
-            "name": "Reach The Goal!",
-            "ref": "Candy Constellation/Goal 2/Reach The Goal!/"
+            "name": "Goal Game",
+            "ref": "Candy Constellation/Goal 2/Goal Game/"
           }
         ],
         "map_locations": [

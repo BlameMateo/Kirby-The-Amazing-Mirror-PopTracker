@@ -201,28 +201,18 @@ function onClear(slot_data)
     if slot_data["ground_items"] then
         if slot_data["ground_items"] == true then
             Tracker:FindObjectForCode("ground_items").CurrentStage = 1
-			
         end
     end
 
     if slot_data["room_sanity"] then
         if slot_data["room_sanity"] == true then
             Tracker:FindObjectForCode("roomsanity").CurrentStage = 1
-			
         end
     end
 
     if slot_data["ability_randomization_passive_enemies"] then
         if slot_data["ability_randomization_passive_enemies"] == true then
             Tracker:FindObjectForCode("passive").CurrentStage = 1
-			
-        end
-    end
-
-    if slot_data["ability_randomization_minny"] then
-        if slot_data["ability_randomization_minny"] == true then
-            Tracker:FindObjectForCode("minny").CurrentStage = 1
-			
         end
     end
 
@@ -230,7 +220,6 @@ function onClear(slot_data)
     if slot_data["ability_randomization_minibosses"] then
         if slot_data["ability_randomization_minibosses"] == true then
             Tracker:FindObjectForCode("minibosses").CurrentStage = 1
-			
         end
     end
 

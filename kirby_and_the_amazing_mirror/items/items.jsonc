@@ -157,7 +157,22 @@
     "type": "toggle"
   },
 
+  // Kirby Basic Abilities
 
+  {
+    "name": "Phone",
+    "codes": "phone",
+    "img": "images/items/phone.png",
+    "type": "toggle"
+  },
+
+
+  {
+    "name": "Starting Mirror",
+    "codes": "starting mirror",
+    "img": "images/items/route.png",
+    "type": "toggle"
+  },
   {
     "name": "Rainbow Route East Hub",
     "codes": "rainbow east hub",
@@ -248,54 +263,60 @@
     "img": "images/items/candy hub.png",
     "type": "toggle"
   },
+  {
+    "name": "Copy Ability Hub",
+    "codes": "copy hub",
+    "img": "images/items/secret.png",
+    "type": "toggle"
+  },
 
 
   {
     "name": "Moonlight Mansion Key",
     "codes": "moonlight key",
-    "img": "images/items/moonlight hub.png",
+    "img": "images/items/moonlight_key.png",
     "type": "toggle"
   },
   {
     "name": "Cabbage Cavern Key",
     "codes": "cabbage key",
-    "img": "images/items/cabbage hub 2.png",
+    "img": "images/items/cabbage_key.png",
     "type": "toggle"
   },
   {
     "name": "Mustard Mountain Key",
     "codes": "mustard key",
-    "img": "images/items/mustard hub.png",
+    "img": "images/items/mustard_key.png",
     "type": "toggle"
   },
   {
     "name": "Carrot Castle Key",
     "codes": "carrot key",
-    "img": "images/items/carrot hub.png",
+    "img": "images/items/carrot_key.png",
     "type": "toggle"
   },
   {
     "name": "Olive Ocean Key",
     "codes": "olive key",
-    "img": "images/items/olive hub.png",
+    "img": "images/items/olive_key.png",
     "type": "toggle"
   },
   {
     "name": "Peppermint Palace Key",
     "codes": "peppermint key",
-    "img": "images/items/peppermint hub 2.png",
+    "img": "images/items/peppermint_key.png",
     "type": "toggle"
   },
   {
     "name": "Radish Ruins Key",
     "codes": "radish key",
-    "img": "images/items/radish hub.png",
+    "img": "images/items/radish_key.png",
     "type": "toggle"
   },
   {
     "name": "Candy Constellation Key",
     "codes": "candy key",
-    "img": "images/items/candy hub.png",
+    "img": "images/items/candy_key.png",
     "type": "toggle"
   },
 
@@ -4085,24 +4106,28 @@
     "name": "Moonlight Mansion Lever",
     "codes": "mm_lever",
     "img": "images/items/lever.png",
+    "disabled_img": "images/items/lever_g.png",
     "type": "toggle"
   },
   {
     "name": "Olive Ocean Lever",
     "codes": "oo_lever",
     "img": "images/items/lever.png",
+    "disabled_img": "images/items/lever_g.png",
     "type": "toggle"
   },
   {
     "name": "Carrot Castle Lever",
     "codes": "cc_lever",
     "img": "images/items/lever.png",
+    "disabled_img": "images/items/lever_g.png",
     "type": "toggle"
   },
   {
     "name": "Radish Ruins Lever",
     "codes": "rr_lever",
     "img": "images/items/lever.png",
+    "disabled_img": "images/items/lever_g.png",
     "type": "toggle"
   },
   {
@@ -4123,7 +4148,7 @@
 
 
   {
-    "name": "Vitality",
+    "name": "Bonus Vitality",
     "type": "consumable",
     "codes": "bonus_vitality",
     "max_quantity": "5",

@@ -198,7 +198,7 @@
           },
           {
             "name": "Small Chest",
-            "access_rules": "",
+            "access_rules": "mini",
             "visibility_rules": [],
             "sections": [
               {
@@ -432,6 +432,7 @@
             "map_locations": [
               {
                 "map": "olive 13",
+                "size": 10,
                 "x": 15,
                 "y": 15
               }
@@ -450,8 +451,9 @@
             "map_locations": [
               {
                 "map": "olive 13",
-                "x": 170,
-                "y": 115
+                "size": 10,
+                "x": 20,
+                "y": 40
               }
             ]
           }
@@ -544,7 +546,7 @@
           },
           {
             "name": "Small Chest",
-            "access_rules": "",
+            "access_rules": "$cancutrope",
             "visibility_rules": [],
             "sections": [
               {
@@ -889,7 +891,7 @@
           },
           {
             "name": "Big Chest",
-            "access_rules": "",
+            "access_rules": "$canpoundpegs",
             "visibility_rules": [],
             "sections": [
               {
@@ -935,11 +937,10 @@
             ]
           },
           {
-            "name": "Reach The Goal!",
+            "name": "Goal Game",
             "access_rules": "",
             "visibility_rules": [
-              "ground_items",
-              "ground_on"
+              ""
             ],
             "sections": [
               {
@@ -950,8 +951,8 @@
             "map_locations": [
               {
                 "map": "olive g1",
-                "x": 450,
-                "y": 450
+                "x": 1888,
+                "y": 57
               }
             ]
           }
@@ -959,9 +960,7 @@
       },
       {
         "name": "Goal 2",
-        "access_rules": [
-          ""
-        ],
+        "access_rules": [],
         "children": [
           {
             "name": "Enter Olive Ocean Goal 2",
@@ -986,7 +985,12 @@
           },
           {
             "name": "Small Chest",
-            "access_rules": "",
+            "access_rules": [
+              "ice",
+              "master",
+              "ufo",
+              "crash"
+            ],
             "visibility_rules": [],
             "sections": [
               {
@@ -1004,11 +1008,10 @@
             ]
           },
           {
-            "name": "Reach The Goal!",
+            "name": "Goal Game",
             "access_rules": "",
             "visibility_rules": [
-              "ground_items",
-              "ground_on"
+              ""
             ],
             "sections": [
               {
@@ -1019,8 +1022,8 @@
             "map_locations": [
               {
                 "map": "olive g2",
-                "x": 160,
-                "y": 70
+                "x": 704,
+                "y": 38
               }
             ]
           }

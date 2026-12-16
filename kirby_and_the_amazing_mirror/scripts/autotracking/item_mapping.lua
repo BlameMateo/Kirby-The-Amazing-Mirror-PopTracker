@@ -39,6 +39,7 @@ ITEM_MAPPING = {
 	[BASE_ITEM_ID + 00047] = { { "radish key" } },
 	[BASE_ITEM_ID + 00048] = { { "candy key" } },
 	
+	[BASE_ITEM_ID + 00416] = { { "starting mirror" } },
 	[BASE_ITEM_ID + 00401] = { { "rainbow east hub" } },
 	[BASE_ITEM_ID + 00402] = { { "moonlight hub" } },
 	[BASE_ITEM_ID + 00403] = { { "rainbow south hub" } },
@@ -54,7 +55,9 @@ ITEM_MAPPING = {
 	[BASE_ITEM_ID + 00413] = { { "cabbage east hub" } },
 	[BASE_ITEM_ID + 00414] = { { "olive hub" } },
 	[BASE_ITEM_ID + 00415] = { { "candy hub" } },
+	[BASE_ITEM_ID + 00500] = { { "copy hub" } },
 
+	[BASE_ITEM_ID + 00501] = { { "phone" } },
 	[BASE_ITEM_ID + 00025] = { { "sound player" } },
 	
 	[BASE_ITEM_ID + 00018] = { { "carrot vitality" } },

@@ -13,3 +13,4 @@ Feel free to post any issues you find on Github, or ask any questions in the Kir
 ## Credits
 
 Massive thanks to @RunInAWeek for the original work he put into this already.
+Thanks to Aarcayne Art for their work in making the custom area key sprites.

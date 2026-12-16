@@ -402,8 +402,8 @@
             "map_locations": [
               {
                 "map": "radish 12",
-                "x": 170,
-                "y": 115
+                "x": 200,
+                "y": 40
               }
             ]
           }
@@ -698,7 +698,7 @@
             ]
           },
           {
-            "name": "Small Chest 1",
+            "name": "Small Chest Bottom",
             "access_rules": "",
             "visibility_rules": [],
             "sections": [
@@ -717,7 +717,7 @@
             ]
           },
           {
-            "name": "Small Chest 2",
+            "name": "Small Chest Top",
             "access_rules": "",
             "visibility_rules": [],
             "sections": [
@@ -816,7 +816,7 @@
       {
         "name": "Chest 1",
         "access_rules": [
-          ""
+          "$canpoundpegs"
         ],
         "children": [
           {
@@ -889,7 +889,7 @@
           },
           {
             "name": "Big Chest",
-            "access_rules": "",
+            "access_rules": ["sword", "ufo", "smash", "master", "phone"],
             "visibility_rules": [],
             "sections": [
               {
@@ -954,11 +954,10 @@
             ]
           },
           {
-            "name": "Reach The Goal!",
+            "name": "Goal Game",
             "access_rules": "",
             "visibility_rules": [
-              "ground_items",
-              "ground_on"
+              ""
             ],
             "sections": [
               {
@@ -969,8 +968,8 @@
             "map_locations": [
               {
                 "map": "radish g1",
-                "x": 450,
-                "y": 450
+                "x": 704,
+                "y": 85
               }
             ]
           }
@@ -1004,11 +1003,10 @@
             ]
           },
           {
-            "name": "Reach The Goal!",
+            "name": "Goal Game",
             "access_rules": "",
             "visibility_rules": [
-              "ground_items",
-              "ground_on"
+              ""
             ],
             "sections": [
               {
@@ -1019,8 +1017,8 @@
             "map_locations": [
               {
                 "map": "radish g2",
-                "x": 160,
-                "y": 70
+                "x": 832,
+                "y": 57
               }
             ]
           }

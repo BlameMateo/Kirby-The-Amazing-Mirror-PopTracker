@@ -14,43 +14,43 @@
           {
             "type": "itemgrid",
             "item_margin": "0, 2", 
-            "item_size": 60,   
+            "item_size": 53,   
             "h_alignment": "center",
             "rows": [
               [
-                "cook",
-                "burning",
                 "beam",
-                "stone",
-                "smash"
-              ],
-              [
-                "tornado",
-                "crash",
                 "bomb",
-                "missile",
-                "throw"
+                "burning",
+                "cook",
+                "crash"
               ],
               [
-                "ufo",
-                "fire",
-                "spark",
-                "cutter",
-                "sword"
-              ],
-              [
-                "fighter",
-                "laser",
                 "cupid",
-                "ice",
-                "hammer"
+                "cutter",
+                "fighter",
+                "fire",
+                "ice"
+              ],
+              [
+                "hammer",
+                "laser",
+                "magic",
+                "mini",
+                "missile"
               ],
               [
                 "parasol",
                 "sleep",
-                "magic",
-                "wheel",
-                "mini"
+                "smash",
+                "spark",
+                "stone"
+              ],
+              [
+                "sword",
+                "throw",
+                "tornado",
+                "ufo",
+                "wheel"
               ]
             ]
           }
@@ -71,11 +71,12 @@
         "content": [
           {
             "type": "itemgrid",
-            "item_margin": "0, 2", 
-            "item_size": 40,   
+            "item_margin": "0, 1", 
+            "item_size": 30,   
             "h_alignment": "center",
             "rows": [
               [
+                "starting mirror",
                 "rainbow east hub",
                 "rainbow south hub",
                 "rainbow west hub",
@@ -92,7 +93,8 @@
                 "peppermint east hub",
                 "peppermint west hub",
                 "radish hub",
-                "candy hub"
+                "candy hub",
+                "copy hub"
               ]
             ]
           }
@@ -115,7 +117,7 @@
           {
             "type": "itemgrid",
             "item_margin": "0, -1", 
-            "item_size": 25,   
+            "item_size": 22,   
             "h_alignment": "center",
             "rows": [
               [
@@ -322,7 +324,7 @@
           {
             "type": "itemgrid",
             "item_margin": "2,2",     
-            "item_size": 60,   
+            "item_size": 50,   
             "h_alignment": "center",
             "rows": [
               [
@@ -333,6 +335,7 @@
                 "rr_lever"
               ],
               [
+                "phone",
                 "moonlight key",
                 "cabbage key",
                 "mustard key",

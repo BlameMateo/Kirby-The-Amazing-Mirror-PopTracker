@@ -26,8 +26,12 @@ function cancutrope()
     return has("cutter") or has("sword") or has("cupid") or has("smash") or has("master")
 end
 
-function canbreakblocks()
-    return has("hammer") or has("stone") or has("throw") or has("burning") or has("missile") or has("ufo") or has("smash") or has("master")
+function canbreakhorizontalmetal()
+    return has("hammer") or has("burning") or has("missile") or has("ufo") or has("smash") or has("master")
+end
+
+function canbreakverticalmetal()
+    return has("hammer") or has("stone") or has("burning") or has("missile") or has("ufo") or has("smash") or has("master")
 end
 
 function canlightfuses()
@@ -36,6 +40,10 @@ end
 
 function canpoundpegs()
     return  has("hammer") or has("stone") or has("smash") or has("master")
+end
+
+function canactivatecloseswitch()
+    return  has("fire") or has("ice") or has("beam") or has("ufo") or has ("sword") or has ("fighter") or has ("smash") or has ("crash") or has ("master")
 end
 
 function canaccessrainbow()
@@ -95,7 +103,7 @@ end
 function canaccesscandy()
     return  has("candy key") and (
         canaccessmoonlight()
-        or canaccessmustard()
+        or (canaccessmustard() and has ("mini"))
         or canaccesspeppermint()
         or has ("candy hub")
     )

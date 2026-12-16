@@ -15,7 +15,7 @@
           "content": [
             {
               "type": "group",
-              "header": "Abilities/Items",
+              "header": "Copy Abilities",
               "dock": "top",
               "content": {
                 "type": "layout",
